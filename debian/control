@@ -9,6 +9,7 @@ Build-Depends-Arch:
  libglib2.0-dev,
  libprotobuf-dev,
  protobuf-compiler,
+ libsystemd-dev,
 Standards-Version: 4.7.4
 Homepage: https://github.com/qualcomm/camera-service
 
